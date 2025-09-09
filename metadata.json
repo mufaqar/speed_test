@@ -1,0 +1,5 @@
+{
+  "name": "Cyber Speed Test",
+  "description": "A modern, visually appealing internet speed test application that measures your ping, download, and upload speeds with a futuristic cyberpunk-themed interface.",
+  "requestFramePermissions": []
+}
